@@ -1,0 +1,13 @@
+{
+  "name": "w16-1-csv-starter",
+  "version": "1.0.0",
+  "description": "Workshop 16.1 starter - CSV roster in, HTML table out (Arena Architects)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "license": "MIT"
+}
