@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Core Concept Lectures — Q3 (13–19)</title>
+<style>
+  :root { --bg:#14171a; --panel:#1c2126; --line:#2c333a; --text:#e8eaed; --muted:#9aa4ad; --accent:#4CAF50; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f6f7f8; --panel:#fff; --line:#dfe3e6; --text:#1a1a1a; --muted:#5f6a72; }
+  }
+  * { box-sizing:border-box }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.55; }
+  main { max-width:960px; margin:0 auto; padding:2.2rem 1.2rem 4rem; }
+  .badge { display:inline-block; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; font-weight:700;
+            padding:.4em 1.1em; border-radius:999px; color:var(--accent);
+            background:rgba(76,175,80,.12); border:1px solid rgba(76,175,80,.5); margin-bottom:.8rem; }
+  h1 { font-size:1.9rem; margin:.2rem 0 .4rem; }
+  .sub { color:var(--muted); max-width:760px; margin:0 0 1.4rem; }
+  section { background:var(--panel); border:1px solid var(--line); border-radius:12px;
+             padding:.9rem 1.2rem 1.1rem; margin:0 0 1rem; }
+  h2 { font-size:.95rem; letter-spacing:.05em; text-transform:uppercase; color:var(--accent); margin:.3rem 0 .6rem; }
+  ul { list-style:none; margin:0; padding:0; }
+  li { border-top:1px solid var(--line); }
+  li:first-child { border-top:0 }
+  a { display:flex; flex-wrap:wrap; align-items:baseline; gap:.5rem; text-decoration:none;
+       color:var(--text); padding:.6rem .2rem; }
+  a:hover { color:var(--accent) }
+  .cid { font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:.85rem;
+          background:rgba(76,175,80,.12); border:1px solid rgba(76,175,80,.4); color:var(--accent);
+          border-radius:6px; padding:.1em .5em; }
+  .meta { color:var(--muted); font-size:.85rem; }
+  footer { color:var(--muted); font-size:.85rem; border-top:1px solid var(--line); padding-top:1rem; margin-top:1.6rem; }
+  footer code { background:var(--panel); padding:.1em .4em; border-radius:4px; border:1px solid var(--line); }
+</style>
+</head>
+<body>
+<main>
+  <span class="badge">Core Concept · Quarter 3</span>
+  <h1>Core Concept Lectures — Q3</h1>
+  <p class="sub">Short (5–15 min) instructor-led lectures delivered <b>after</b> each workshop and
+  <b>before</b> the topic quiz: the formal terms for what students just built. Each deck pairs 1:1 with a
+  workshop in <code>workshops/q3/</code>. The 25 larger lecture decks remain the deeper-study resources.</p>
+    <section>
+      <h2>Lecture 13 — Express Basics: servers, templates, forms, data files, routes</h2>
+      <ul>
+      <li><a href="CC13.1-clients-servers-routes.html"><span class="cid">CC13.1</span> Clients, Servers &amp; Routes <span class="meta">· 7 min · after W13.1</span></a></li>
+      <li><a href="CC13.2-templates-and-rendering.html"><span class="cid">CC13.2</span> Templates &amp; Rendering <span class="meta">· 7 min · after W13.2</span></a></li>
+      <li><a href="CC13.3-forms-and-post.html"><span class="cid">CC13.3</span> Forms, POST &amp; req.body <span class="meta">· 8 min · after W13.3</span></a></li>
+      <li><a href="CC13.4-data-files.html"><span class="cid">CC13.4</span> Data Files &amp; the Source of Truth <span class="meta">· 7 min · after W13.4</span></a></li>
+      <li><a href="CC13.5-dynamic-routes.html"><span class="cid">CC13.5</span> Dynamic Routes &amp; URL Parameters <span class="meta">· 6 min · after W13.5</span></a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Lecture 14 — Data Modeling: entities, keys, relationships</h2>
+      <ul>
+      <li><a href="CC14.1-entities-and-tables.html"><span class="cid">CC14.1</span> Entities, Tables &amp; Designing First <span class="meta">· 6 min · after W14.1</span></a></li>
+      <li><a href="CC14.2-keys-and-one-to-many.html"><span class="cid">CC14.2</span> Keys &amp; the One-to-Many Rule <span class="meta">· 8 min · after W14.2</span></a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Lecture 15 — Database &amp; SQLite: queries, CRUD, validation, JOIN</h2>
+      <ul>
+      <li><a href="CC15.1-queries.html"><span class="cid">CC15.1</span> Queries: Asking the Database <span class="meta">· 7 min · after W15.1</span></a></li>
+      <li><a href="CC15.2-crud-create-read.html"><span class="cid">CC15.2</span> CRUD: Create &amp; Read <span class="meta">· 8 min · after W15.2</span></a></li>
+      <li><a href="CC15.3-update-delete-validate.html"><span class="cid">CC15.3</span> Update, Delete &amp; Server-Side Validation <span class="meta">· 8 min · after W15.3</span></a></li>
+      <li><a href="CC15.4-relationships-and-join.html"><span class="cid">CC15.4</span> Relationships &amp; JOIN <span class="meta">· 8 min · after W15.4</span></a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Lecture 16 — CSV &amp; tabular data</h2>
+      <ul>
+      <li><a href="CC16.1-csv-structured-data.html"><span class="cid">CC16.1</span> CSV: Structured Data in Motion <span class="meta">· 7 min · after W16.1</span></a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Lecture 17 — JSON &amp; APIs</h2>
+      <ul>
+      <li><a href="CC17.1-json-endpoints.html"><span class="cid">CC17.1</span> JSON Endpoints &amp; fetch() <span class="meta">· 7 min · after W17.1</span></a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Lecture 18 — API testing &amp; debugging</h2>
+      <ul>
+      <li><a href="CC18.1-network-and-status-codes.html"><span class="cid">CC18.1</span> The Network Tab &amp; Status Codes <span class="meta">· 6 min · after W18.1</span></a></li>
+      <li><a href="CC18.2-bug-reports.html"><span class="cid">CC18.2</span> Bug Reports &amp; the Debug Loop <span class="meta">· 7 min · after W18.2</span></a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Lecture 19 — Code organization</h2>
+      <ul>
+      <li><a href="CC19.1-naming-and-small-functions.html"><span class="cid">CC19.1</span> Naming &amp; Small Functions <span class="meta">· 7 min · after W19.1</span></a></li>
+      <li><a href="CC19.2-separation-of-concerns.html"><span class="cid">CC19.2</span> Separation of Concerns (MVC-lite) <span class="meta">· 9 min · after W19.2</span></a></li>
+      </ul>
+    </section>
+  <footer>
+    Present: open a deck, pick <b>Manual navigation</b> (or auto-play with voice), arrow keys / buttons to move.
+    Everything is embedded — works fully offline, no CDN, no build step.<br>
+    See <code>core-concepts/README.md</code> for usage and <code>core-concepts/q3/MAPPING.md</code> for the
+    workshop → lecture → quiz → gate alignment records.
+  </footer>
+</main>
+</body>
+</html>
